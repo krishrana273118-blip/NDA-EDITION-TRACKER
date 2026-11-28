@@ -1,0 +1,6 @@
+{
+  "name": "Discipline & Gains Tracker — NDA Edition",
+  "description": "Class 11 NDA Cadet tracker combining daily habit discipline, progressive running, TDEE & muscle gain analytics, study mastery with donut charts, and a multi-turn Gemini AI NDA Mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
